@@ -1,0 +1,18 @@
+{
+ "name": "Organiza tus Finanzas",
+ "short_name": "Mis Finanzas",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "lang": "es",
+ "description": "Tu radiografía financiera, tu plan para salir de deudas y para llegar a tus metas.",
+ "background_color": "#f3f6fa",
+ "theme_color": "#0f2a4a",
+ "icons": [
+  { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+  { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+  { "src": "img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+ ]
+}
