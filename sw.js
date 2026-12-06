@@ -1,5 +1,5 @@
 /* Service worker de Organiza tus Finanzas: guarda la app en caché para que funcione sin internet. */
-const VERSION = 'otf-v1';
+const VERSION = 'otf-v2';
 const FILES = ['./', './index.html', './app.css', './app.js', './manifest.webmanifest',
   './img/icon-192.png', './img/icon-512.png', './img/icon-maskable-512.png', './img/apple-touch-icon.png', './img/favicon.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())); });

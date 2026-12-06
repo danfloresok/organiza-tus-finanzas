@@ -1,4 +1,4 @@
-/* Organiza tus Finanzas · sin ganar más
+/* Organiza tus Finanzas · en solo 5 minutos al día
    App genérica: cualquier moneda, ingresos de varias fuentes y frecuencias.
    Todo se guarda en el dispositivo (localStorage). Sin servidores ni claves bancarias. */
 'use strict';
@@ -290,7 +290,7 @@
 
   function vWelcome() {
     return `<div class="welcome fade-in">
-      <div class="logo"><i>$</i><div>Organiza tus Finanzas<div class="tiny faint" style="letter-spacing:.08em">SIN GANAR MÁS</div></div></div>
+      <div class="logo"><i>$</i><div>Organiza tus Finanzas<div class="tiny faint" style="letter-spacing:.08em">EN SOLO 5 MINUTOS AL DÍA</div></div></div>
       <h1>Tu dinero, <em>claro</em> y con un plan.</h1>
       <p class="muted" style="font-size:16px">En 5 minutos ves cuánto se te escapa, cuándo sales de deudas y cuándo llegas a tus metas.</p>
       <div class="pts">
